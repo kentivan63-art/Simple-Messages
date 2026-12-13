@@ -1,0 +1,6 @@
+{
+  "name": "Yulepost",
+  "description": "Craft and send animated Christmas greeting cards filled with seasonal warmth, interactive mini animations, and heartfelt messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
